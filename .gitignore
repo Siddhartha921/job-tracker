@@ -1,0 +1,17 @@
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Secrets and local settings
+.env
+
+# Local database and uploads
+*.sqlite3
+media/
+
+# Editor folders
+.vscode/
+.idea/
